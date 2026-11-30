@@ -25,8 +25,10 @@ Construct a non-trivial, non-Gaussian Euclidean scalar quantum field theory with
 
 ## Steps
 
+- [[programs/non-perturbative-construction-and-non-triviality-of-4d-e/frt_9b26e7fad1cc|Push the frontier: Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory]] `verified` · w60
 - [[programs/non-perturbative-construction-and-non-triviality-of-4d-e/pm-046-formalize|Formalize Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory in Lean 4]] `verifying` · w20
 - [[programs/non-perturbative-construction-and-non-triviality-of-4d-e/pm-046-frontier|Map barriers, subcases & attack frontier for Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory]] `open` · w30
+- [[programs/non-perturbative-construction-and-non-triviality-of-4d-e/task_a8bec1290830b654|Give a test excluding contact-only non-Gaussianity from reconstructed quartic theories]] `verified` · w10
 
 <!-- agihome:end -->
 
