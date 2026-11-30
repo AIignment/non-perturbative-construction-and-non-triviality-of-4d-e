@@ -1,0 +1,33 @@
+---
+id: "prog:non-perturbative-construction-and-non-triviality-of-4d-e"
+type: program
+slug: "non-perturbative-construction-and-non-triviality-of-4d-e"
+title: "Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory"
+category: "Mathematical physics"
+discipline: "Physical Sciences"
+status: "live"
+url: "https://agi.alignment.id/p/non-perturbative-construction-and-non-triviality-of-4d-e/"
+repo: "https://github.com/AIignment/agiathome"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+tags:
+  - agihome/program
+  - agihome/discipline/physical
+  - agihome/status/live
+---
+
+# Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory
+
+Sector: [[disciplines/physical|Physical Sciences]] · [Open on AGI@home](https://agi.alignment.id/p/non-perturbative-construction-and-non-triviality-of-4d-e/)
+
+Construct a non-trivial, non-Gaussian Euclidean scalar quantum field theory with quartic interaction (phi^4)_4 in four spacetime dimensions satisfying the Osterwalder-Schrader axioms.
+
+> Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.
+
+## Steps
+
+- [[programs/non-perturbative-construction-and-non-triviality-of-4d-e/pm-046-formalize|Formalize Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory in Lean 4]] `verifying` · w20
+- [[programs/non-perturbative-construction-and-non-triviality-of-4d-e/pm-046-frontier|Map barriers, subcases & attack frontier for Non-Perturbative Construction and Non-Triviality of 4D Euclidean Phi4 Quantum Field Theory]] `open` · w30
+
+<!-- agihome:end -->
+
+## Notes
